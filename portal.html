@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Job Portal | CareerPulse</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container">
+            <a href="index.html" class="logo">CareerPulse</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portal.html" class="active">Job Portal</a></li>
+                <li><a href="prep-dsa.html">DSA Sheet</a></li>
+                <li><a href="prep-aptitude.html">Prep Resources</a></li>
+                <li><a href="company-prep.html">Company Prep</a></li>
+            </ul>
+            <a href="portal.html" class="btn btn-primary">Find Jobs</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 140px; padding-bottom: 80px;">
+        <header class="animate-in" style="margin-bottom: 40px;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 12px;">Explore Opportunities</h1>
+            <p style="color: var(--clr-text-muted);">Discover the best technical roles curated for your skill set.</p>
+        </header>
+
+        <!-- Search & Filter -->
+        <section class="filter-container animate-in">
+            <input type="text" id="job-search" placeholder="Search by role, company, or tech stack..." style="flex: 2;">
+            <select id="location-filter">
+                <option value="all">All Locations</option>
+                <option value="remote">Remote</option>
+                <option value="bangalore">Bangalore</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="pune">Pune</option>
+            </select>
+            <button class="btn btn-primary" id="search-btn">Search Jobs</button>
+        </section>
+
+        <!-- Job List -->
+        <div class="job-list animate-in">
+            <!-- Job 1 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">G</div>
+                    <div>
+                        <h3>Senior Software Engineer</h3>
+                        <p style="color: var(--clr-primary); font-weight: 600; margin-bottom: 4px;">Google</p>
+                        <div class="job-meta">
+                            <span>📍 Bangalore, India</span>
+                            <span>💰 $140k - $220k</span>
+                            <span>🕒 1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">High Priority</span>
+                    <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">M</div>
+                    <div>
+                        <h3>Full Stack Developer</h3>
+                        <p style="color: var(--clr-primary); font-weight: 600; margin-bottom: 4px;">Microsoft</p>
+                        <div class="job-meta">
+                            <span>📍 Remote</span>
+                            <span>💰 Competitive</span>
+                            <span>🕒 5 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag" style="background: rgba(99, 102, 241, 0.1); color: var(--clr-secondary);">Remote Friendly</span>
+                    <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">A</div>
+                    <div>
+                        <h3>SDE - II</h3>
+                        <p style="color: var(--clr-primary); font-weight: 600; margin-bottom: 4px;">Amazon</p>
+                        <div class="job-meta">
+                            <span>📍 Hyderabad, India</span>
+                            <span>💰 $110k - $160k</span>
+                            <span>🕒 3 days ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">Full Time</span>
+                    <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">T</div>
+                    <div>
+                        <h3>System Engineer</h3>
+                        <p style="color: var(--clr-primary); font-weight: 600; margin-bottom: 4px;">TCS Digital</p>
+                        <div class="job-meta">
+                            <span>📍 Mumbai, India</span>
+                            <span>💰 Standard</span>
+                            <span>🕒 1 week ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">Fast Hiring</span>
+                    <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p style="color: var(--clr-text-muted); font-size: 0.9rem;">&copy; 2026 CareerPulse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

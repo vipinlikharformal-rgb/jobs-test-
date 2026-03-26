@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPulse | Premium Job & Preparation Portal</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <meta name="description" content="CareerPulse: The premium hub for job searching and comprehensive interview preparation.">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container">
+            <a href="index.html" class="logo">CareerPulse</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="portal.html">Job Portal</a></li>
+                <li><a href="prep-dsa.html">DSA Sheet</a></li>
+                <li><a href="prep-aptitude.html">Prep Resources</a></li>
+                <li><a href="company-prep.html">Company Prep</a></li>
+            </ul>
+            <a href="portal.html" class="btn btn-primary">Find Jobs</a>
+        </div>
+    </nav>
+
+    <!-- Main Dashboard -->
+    <main style="padding-top: 140px; padding-bottom: 80px;">
+        <div class="container">
+            <!-- Hero Dashboard -->
+            <header class="animate-in" style="margin-bottom: 60px;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 16px; background: linear-gradient(135deg, #fff, #94a3b8); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Your Career Roadmap, <br><span style="color: var(--clr-primary);">Reimagined.</span></h1>
+                <p style="color: var(--clr-text-muted); font-size: 1.25rem; max-width: 600px;">The only platform you need for both finding the best technical roles and mastering the interviews to land them.</p>
+            </header>
+
+            <!-- Stats Bar -->
+            <div class="animate-in" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-bottom: 80px;">
+                <div class="glass" style="padding: 24px; border-radius: 20px; text-align: center;">
+                    <div style="font-size: 2rem; font-weight: 800; color: var(--clr-primary);">1.2k+</div>
+                    <div style="color: var(--clr-text-muted); font-size: 0.9rem;">Active Job Listings</div>
+                </div>
+                <div class="glass" style="padding: 24px; border-radius: 20px; text-align: center;">
+                    <div style="font-size: 2rem; font-weight: 800; color: var(--clr-secondary);">450+</div>
+                    <div style="color: var(--clr-text-muted); font-size: 0.9rem;">DSA Problems</div>
+                </div>
+                <div class="glass" style="padding: 24px; border-radius: 20px; text-align: center;">
+                    <div style="font-size: 2rem; font-weight: 800; color: #10b981;">50+</div>
+                    <div style="color: var(--clr-text-muted); font-size: 0.9rem;">Company Guides</div>
+                </div>
+                <div class="glass" style="padding: 24px; border-radius: 20px; text-align: center;">
+                    <div style="font-size: 2rem; font-weight: 800; color: #f59e0b;">95%</div>
+                    <div style="color: var(--clr-text-muted); font-size: 0.9rem;">Success Rate</div>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="animate-in" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px;">
+                <!-- Job Portal Card -->
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/></svg>
+                    </div>
+                    <h3>Technical Job Portal</h3>
+                    <p style="color: var(--clr-text-muted); margin-bottom: 24px;">Browse curated software engineering, data science, and product roles from major tech firms.</p>
+                    <a href="portal.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Explore Jobs</a>
+                </div>
+
+                <!-- DSA Sheet Card -->
+                <div class="card">
+                    <div class="card-icon" style="color: var(--clr-secondary); background: rgba(99, 102, 241, 0.1);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3>Interactive DSA Sheet</h3>
+                    <p style="color: var(--clr-text-muted); margin-bottom: 24px;">Topic-wise curated problems with progress tracking and persistence. Master competitive programming.</p>
+                    <a href="prep-dsa.html" class="btn" style="width: 100%; justify-content: center; background: var(--clr-surface); border: 1px solid var(--clr-border);">Start Solving</a>
+                </div>
+
+                <!-- Prep Hub Card -->
+                <div class="card">
+                    <div class="card-icon" style="color: #10b981; background: rgba(16, 185, 129, 0.1);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <h3>Non-Coding Prep Hub</h3>
+                    <p style="color: var(--clr-text-muted); margin-bottom: 24px;">Comprehensive resources for Aptitude, Core Subjects (OS/DBMS/CN), and HR interviews.</p>
+                    <a href="prep-aptitude.html" class="btn" style="width: 100%; justify-content: center; background: var(--clr-surface); border: 1px solid var(--clr-border);">View Resources</a>
+                </div>
+
+                <!-- Company Prep Card -->
+                <div class="card">
+                    <div class="card-icon" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Company Insider Prep</h3>
+                    <p style="color: var(--clr-text-muted); margin-bottom: 24px;">Understand hiring rounds, exam patterns, and syllabus for MAANG and top startups.</p>
+                    <a href="company-prep.html" class="btn" style="width: 100%; justify-content: center; background: var(--clr-surface); border: 1px solid var(--clr-border);">Company Insights</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="padding: 60px 0; border-top: 1px solid var(--clr-border); background: #010409;">
+        <div class="container" style="text-align: center;">
+            <div class="logo" style="margin-bottom: 16px;">CareerPulse</div>
+            <p style="color: var(--clr-text-muted); font-size: 0.9rem;">&copy; 2026 CareerPulse. Precision Engineering for Professional Success.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

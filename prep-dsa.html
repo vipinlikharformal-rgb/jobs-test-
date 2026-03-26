@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Practice Sheet | CareerPulse</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container">
+            <a href="index.html" class="logo">CareerPulse</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portal.html">Job Portal</a></li>
+                <li><a href="prep-dsa.html" class="active">DSA Sheet</a></li>
+                <li><a href="prep-aptitude.html">Prep Resources</a></li>
+                <li><a href="company-prep.html">Company Prep</a></li>
+            </ul>
+            <a href="portal.html" class="btn btn-primary">Find Jobs</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 140px; padding-bottom: 80px;">
+        <header class="animate-in" style="margin-bottom: 40px; display: flex; justify-content: space-between; align-items: flex-end;">
+            <div>
+                <h1 style="font-size: 2.5rem; margin-bottom: 12px;">Ultimate DSA Tracker</h1>
+                <p style="color: var(--clr-text-muted);">Curated path to mastering technical interviews.</p>
+            </div>
+            <div id="progress-summary" style="font-weight: 700; color: var(--clr-primary);">
+                <!-- Populated by JS -->
+            </div>
+        </header>
+
+        <!-- Arrays Section -->
+        <section class="animate-in" style="margin-bottom: 60px;">
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                <h2 style="font-size: 1.5rem; color: var(--clr-primary); padding-left: 12px; border-left: 4px solid var(--clr-primary);">Arrays & Hashing</h2>
+            </div>
+            <table class="dsa-table">
+                <thead>
+                    <tr>
+                        <th style="width: 80px;">Status</th>
+                        <th>Problem Statement</th>
+                        <th>Topic</th>
+                        <th>Difficulty</th>
+                        <th>Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-pid="arr-1">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="arr-1"></td>
+                        <td>Two Sum</td>
+                        <td>Hashing</td>
+                        <td><span class="difficulty diff-easy">Easy</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="arr-2">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="arr-2"></td>
+                        <td>Valid Anagram</td>
+                        <td>Strings</td>
+                        <td><span class="difficulty diff-easy">Easy</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="arr-3">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="arr-3"></td>
+                        <td>Group Anagrams</td>
+                        <td>Hashing</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="arr-4">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="arr-4"></td>
+                        <td>Top K Frequent Elements</td>
+                        <td>Heap/Hash</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Two Pointers Section -->
+        <section class="animate-in" style="margin-bottom: 60px;">
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                <h2 style="font-size: 1.5rem; color: var(--clr-secondary); padding-left: 12px; border-left: 4px solid var(--clr-secondary);">Two Pointers & Sliding Window</h2>
+            </div>
+            <table class="dsa-table">
+                <thead>
+                    <tr>
+                        <th style="width: 80px;">Status</th>
+                        <th>Problem Statement</th>
+                        <th>Topic</th>
+                        <th>Difficulty</th>
+                        <th>Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-pid="tp-1">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="tp-1"></td>
+                        <td>Valid Palindrome</td>
+                        <td>Pointers</td>
+                        <td><span class="difficulty diff-easy">Easy</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="tp-2">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="tp-2"></td>
+                        <td>3Sum</td>
+                        <td>Pointers</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="sw-1">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="sw-1"></td>
+                        <td>Longest Substring Without Repeating Characters</td>
+                        <td>Window</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- DP Section -->
+        <section class="animate-in">
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                <h2 style="font-size: 1.5rem; color: #ef4444; padding-left: 12px; border-left: 4px solid #ef4444;">Dynamic Programming</h2>
+            </div>
+            <table class="dsa-table">
+                <thead>
+                    <tr>
+                        <th style="width: 80px;">Status</th>
+                        <th>Problem Statement</th>
+                        <th>Topic</th>
+                        <th>Difficulty</th>
+                        <th>Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-pid="dp-1">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="dp-1"></td>
+                        <td>Climbing Stairs</td>
+                        <td>1D DP</td>
+                        <td><span class="difficulty diff-easy">Easy</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="dp-2">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="dp-2"></td>
+                        <td>Coin Change</td>
+                        <td>1D DP</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="dp-3">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="dp-3"></td>
+                        <td>Longest Increasing Subsequence</td>
+                        <td>1D DP</td>
+                        <td><span class="difficulty diff-medium">Medium</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                    <tr data-pid="dp-4">
+                        <td><input type="checkbox" class="dsa-checkbox" data-pid="dp-4"></td>
+                        <td>Median of Two Sorted Arrays</td>
+                        <td>Binary Search/DP</td>
+                        <td><span class="difficulty diff-hard">Hard</span></td>
+                        <td><a href="#" style="color: var(--clr-primary);">View &rarr;</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p style="color: var(--clr-text-muted); font-size: 0.9rem;">&copy; 2026 CareerPulse. Stay Disciplined.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>
